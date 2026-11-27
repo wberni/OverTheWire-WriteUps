@@ -45,7 +45,8 @@ Never used SSH before? Start with the [connection guide](sshConnection_guide.md)
 | [Level 8 → 9](Walkthroughs/Level8/Level8.md)   | `sort`, `uniq`, finding the unique line        | EN       | ✅     |
 | [Level 9 → 10](Walkthroughs/Level9/Level9.md)  | `file`, `strings`, `grep`                      | EN       | ✅     |
 | [Level 10 → 11](Walkthroughs/Level10/Level10.md)  | `base64`, decoding data                     | EN (extra doc in ES)         | ✅     |
-| [Level 10 → 11](Walkthroughs/Level10/Level10.md)  | `Ceaser Cipher` encryption with `tr`        | EN                           | ✅     |
+| [Level 11 → 12](Walkthroughs/Level11/Level11.md)  | `Ceaser Cipher` encryption with `tr`        | EN                           | ✅     |
+| [Level 12 → 13](Walkthroughs/Level12/Level12.md)  | `hexdump`, `xxd` and compression with `gzip, bzip2, tar`        | EN                           | ✅     |
 
 #### **Legend:** ✅ done · ⏳ pending
 
