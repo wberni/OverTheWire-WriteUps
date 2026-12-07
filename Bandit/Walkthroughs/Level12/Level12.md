@@ -40,7 +40,7 @@ grep, sort, uniq, strings, base64, tr, tar, gzip, bzip2, xxd, mkdir, cp, mv, fil
 
 ### Step 1 — Connect to the Server
 
-If you haven't used SSH before, see [How to connect to the server](../../sshConnection_guide) for a full explanation.
+If you haven't used SSH before, see [How to connect to the server](../../sshConnection_guide.md) for a full explanation.
 
 ~~~ bash
 ssh bandit12@bandit.labs.overthewire.org -p 2220
