@@ -20,21 +20,21 @@ millionth   <password_here>
 ~~~
 
 #### Explanation
-Para este nivel, como pensé que lo mejor sería utilizar un comando de filtrado, decidí probar con **`grep`**: **imprime lineas según patrones dentro de directorios o archivos que coincidan.**
-`grep` se utiliza, por ejemplo, como _cuando queremos filtrar lineas en un archivo segun palabras que nos indiquen error:_
+For this level, since I thought it would be best to use a filtering command, I decided to try **`grep`**: **it prints lines that match patterns in directories or files.**
+`grep` is useful, for example, _when we want to filter lines in a file for words that indicate an error:_
 ~~~ bash
 journalctl -xe | grep "error:\|failed:"
 ~~~
-(el backslash '\' es un separador que le indica al shell que '|' es un pipe y no un caracter más del string de busqueda. El 'pipe' conecta la salida de un comando con la entrada de otro)
+(the backslash '\' is an escape character that tells the shell that '|' is a pipe and not another character in the search string. The 'pipe' connects the output of one command to the input of another)
 
-Entonces lo utilice para imprimir la linea del archivo _data.txt_ que coincidiera con el patrón de tener la palabra _'milliont'_:
+So I used it to print the line in the _data.txt_ file that matched the pattern containing the word _'milliont'_:
 ~~~bash
 bandit7@bandit:~$ grep millionth data.txt
 millionth	<password_here>
 ~~~
 
-Previamente también utilicé `grep --count '' data.txt` para saber la cantidad de lineas que contenia el archivo antes de filtrar. Aunque segun la consigna podria haberlo salteado, lo considero como una buena practica hacer cosas como estas antes para saber con que vector de ataque estoy laburando previamente a hacer algo.
-Dentro de esta linea, el parametro `--count` (o `-c`) devuelve el número de entradas (si buscamos por archivo, serian _lineas_) que coincidan con el patrón que buscamos. Como el patron es `''` (ninguno): nos imprime la cantidad de lineas _totales_ que hay en el archivo:
+I also previously used `grep --count '' data.txt` to find out how many lines the file contained before filtering it. Although I could have skipped this step according to the instructions, I consider it good practice to do things like this beforehand so I know what I'm working with before taking action.
+In this command, the `--count` (or `-c`) option returns the number of entries (when searching a file, these would be _lines_) that match the pattern we're searching for. Since the pattern is `''` (none), it prints the _total_ number of lines in the file:
 ~~~bash
 bandit7@bandit:~$ grep -c '' data.txt
 98567
