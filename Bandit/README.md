@@ -51,13 +51,10 @@ Never used SSH before? Start with the [connection guide](sshConnection_guide.md)
 
 #### **Legend:** ✅ done · ⏳ pending
 
-#### **Legend:** ✅ done · ⏳ pending
-
 ---
 
 # Notes
 - Early writeups use an older format; later ones use the current format
-- Level 7 is written in spanish, i'll translate it later
 - This is a work in progress, not totally completed. New levels will be added as I complete them
 
 </div>
