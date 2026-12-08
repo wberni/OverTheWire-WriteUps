@@ -48,6 +48,7 @@ Never used SSH before? Start with the [connection guide](sshConnection_guide.md)
 | [Level 11 → 12](Walkthroughs/Level11/Level11.md)  | `Ceaser Cipher` encryption with `tr`        | EN                           | ✅     |
 | [Level 12 → 13](Walkthroughs/Level12/Level12.md)  | `hexdump`, `xxd` and compression with `gzip, bzip2, tar`        | EN                           | ✅     |
 | [Level 13 → 14](Walkthroughs/Level13/Level13.md)  | ssh keys, transfer files in a network with `scp`,`chmod`, octal permissions        | EN                           | ✅     |
+| [Level 13 → 14](Walkthroughs/Level14/Level14.md)  | localhost & loopback, ports, sockets, network scanning w/nmap, netcat        | EN                           | ✅     |
 
 #### **Legend:** ✅ done · ⏳ pending
 
